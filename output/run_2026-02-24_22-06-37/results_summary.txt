@@ -1,0 +1,162 @@
+================================================================================
+                        SMARTFRIDGE - DETECTION RESULTS                         
+================================================================================
+Run ID: 2026-02-24_22-06-37
+System: Hybrid ORB + OCR
+Images Processed: 1
+
+--------------------------------------------------------------------------------
+IMAGE: ImHungry.jpg
+--------------------------------------------------------------------------------
+Regions Analyzed: 43  |  Processing Time: 38.3s  |  Timestamp: 22:07:17
+
+DETECTED PRODUCTS:
+┌────┬─────────────────┬────────┬───────────┬──────────┬──────────┬──────┬────────┬───────────┐
+│ #  │ Product         │ Conf   │ ORB Score │ Total    │ Avg/View │ Views│ OCR    │ Region    │
+│    │                 │        │           │ Matches  │          │      │        │           │
+├────┼─────────────────┼────────┼───────────┼──────────┼──────────┼──────┼────────┼───────────┤
+│ 1  │ soy sauce       │ MEDIUM │ 0.175     │ 174      │ 43.5     │ 4    │ 0.000  │ Region 7  │
+│ 2  │ sweet cream     │ LOW    │ 0.036     │ 69       │ 17.2     │ 1    │ 0.070  │ Region 37 │
+│ 3  │ tomato sauce    │ LOW    │ 0.060     │ 55       │ 55.0     │ 1    │ 0.000  │ Region 40 │
+│ 4  │ tahini          │ LOW    │ 0.028     │ 55       │ 18.3     │ 1    │ 0.076  │ Region 21 │
+│ 5  │ Dates           │ LOW    │ 0.086     │ 51       │ 51.0     │ 1    │ 0.056  │ Region 29 │
+│ 6  │ eegs            │ LOW    │ 0.107     │ 42       │ 42.0     │ 1    │ 0.000  │ Region 20 │
+│ 7  │ Quaker          │ LOW    │ 0.021     │ 41       │ 41.0     │ 1    │ 0.076  │ Region 21 │
+│ 8  │ cucumber*       │ NONE   │ 0.036     │ 14       │ 4.7      │ 3    │ 0.000  │ Region 3  │
+│ 9  │ symphonia*      │ NONE   │ 0.020     │ 12       │ 3.0      │ 3    │ 0.056  │ Region 29 │
+│ 10 │ Chopped tomatos │ LOW    │ 0.071     │ 4        │ 4.0      │ 1    │ 0.000  │ Region 26 │
+│ 11 │ tomato*         │ NONE   │ 0.025     │ 4        │ 2.0      │ 1    │ 0.000  │ Region 27 │
+│ 12 │ Cottage cheese* │ NONE   │ 0.071     │ 4        │ 0.8      │ 1    │ 0.000  │ Region 26 │
+│ 13 │ yellow cheese*  │ NONE   │ 0.002     │ 4        │ 2.0      │ 1    │ 0.076  │ Region 21 │
+│ 14 │ milk tnuva*     │ NONE   │ 0.000     │ 0        │ 0.0      │ 0    │ 0.076  │ Region 21 │
+│ 15 │ tofu            │ LOW    │ 0.000     │ 0        │ 0.0      │ 0    │ 0.076  │ Region 21 │
+│ 16 │ butter          │ LOW    │ 0.000     │ 0        │ 0.0      │ 0    │ 0.076  │ Region 21 │
+│ 17 │ rice*           │ NONE   │ 0.000     │ 0        │ 0.0      │ 0    │ 0.076  │ Region 21 │
+└────┴─────────────────┴────────┴───────────┴──────────┴──────────┴──────┴────────┴───────────┘
+
+* = Not detected (below threshold) | 10 of 17 products detected
+
+MATCH DETAILS (All Products):
+  1. soy sauce [DETECTED] (Confidence: MEDIUM):
+     Total: 174 matches | Avg per view: 43.5 | Views matched: 4
+     Breakdown: PHOTO-2026-02-19-17-24-15: 63 matches, PHOTO-2026-02-19-17-26-01: 16 matches, c4c3934a-c1d4-447a-baf6-16e1aa3f970d: 54 matches, PHOTO-2026-02-19-17-24-56: 41 matches
+
+  2. sweet cream [DETECTED] (Confidence: LOW):
+     Total: 69 matches | Avg per view: 17.2 | Views matched: 1
+     Breakdown: a84c0687-c9f4-454f-a748-ebe85e17f461: 69 matches
+
+  3. tomato sauce [DETECTED] (Confidence: LOW):
+     Total: 55 matches | Avg per view: 55.0 | Views matched: 1
+     Breakdown: 602af46f-78d5-4ec3-b240-7aa8e1e12f82: 55 matches
+
+  4. tahini [DETECTED] (Confidence: LOW):
+     Total: 55 matches | Avg per view: 18.3 | Views matched: 1
+     Breakdown: 91680590-88dc-4745-9f1b-ec2bd3b0adba: 55 matches
+
+  5. Dates [DETECTED] (Confidence: LOW):
+     Total: 51 matches | Avg per view: 51.0 | Views matched: 1
+     Breakdown: PHOTO-2026-02-22-12-16-23: 51 matches
+
+  6. eegs [DETECTED] (Confidence: LOW):
+     Total: 42 matches | Avg per view: 42.0 | Views matched: 1
+     Breakdown: PHOTO-2026-02-22-13-35-45: 42 matches
+
+  7. Quaker [DETECTED] (Confidence: LOW):
+     Total: 41 matches | Avg per view: 41.0 | Views matched: 1
+     Breakdown: a6773df1-9c19-490f-b240-f83c2b480983: 41 matches
+
+  8. cucumber [NOT DETECTED] (Confidence: NONE):
+     Total: 14 matches | Avg per view: 4.7 | Views matched: 3
+     Breakdown: side: 6 matches, angle_45: 4 matches, front: 4 matches
+
+  9. symphonia [NOT DETECTED] (Confidence: NONE):
+     Total: 12 matches | Avg per view: 3.0 | Views matched: 3
+     Breakdown: top: 4 matches, angle_60: 4 matches, front: 4 matches
+
+  10. Chopped tomatos [DETECTED] (Confidence: LOW):
+     Total: 4 matches | Avg per view: 4.0 | Views matched: 1
+     Breakdown: 32577b49-abe6-4a4b-8233-ab7f9da74a4b: 4 matches
+
+  11. tomato [NOT DETECTED] (Confidence: NONE):
+     Total: 4 matches | Avg per view: 2.0 | Views matched: 1
+     Breakdown: front: 4 matches
+
+  12. Cottage cheese [NOT DETECTED] (Confidence: NONE):
+     Total: 4 matches | Avg per view: 0.8 | Views matched: 1
+     Breakdown: PHOTO-2026-02-19-09-34-29: 4 matches
+
+  13. yellow cheese [NOT DETECTED] (Confidence: NONE):
+     Total: 4 matches | Avg per view: 2.0 | Views matched: 1
+     Breakdown: 2e90fb62-14fc-4280-9cd7-0054773d0e46: 4 matches
+
+  14. milk tnuva [NOT DETECTED] (Confidence: NONE):
+     Total: 0 matches | Avg per view: 0.0 | Views matched: 0
+     No matches found
+
+  15. tofu [DETECTED] (Confidence: LOW):
+     Total: 0 matches | Avg per view: 0.0 | Views matched: 0
+     No matches found
+
+  16. butter [DETECTED] (Confidence: LOW):
+     Total: 0 matches | Avg per view: 0.0 | Views matched: 0
+     No matches found
+
+  17. rice [NOT DETECTED] (Confidence: NONE):
+     Total: 0 matches | Avg per view: 0.0 | Views matched: 0
+     No matches found
+
+
+Summary: 1 MEDIUM, 9 LOW → 10 products detected
+Visualizations saved to: /Users/noasandler/COMPUTER VISION/computational_vision_product_detection/output/run_2026-02-24_22-06-37/ImHungry
+
+
+================================================================================
+RECIPE SUGGESTION
+================================================================================
+### Tasty Tofu Scramble with Tomato Sauce
+
+#### Why this works well for a late-night snack
+This tofu scramble is quick to whip up, satisfying, and packed with protein. It’s a perfect light meal that won’t weigh you down before bed, and the flavors from the tomato sauce and spices will keep your taste buds happy!
+
+#### Ingredients 
+- 1 block of **tofu**
+- 1 cup of **chopped tomatoes**
+- 1/4 cup of **tomato sauce**
+- 1 tablespoon of **soy sauce**
+- 1 tablespoon of **butter** (or oil for a lighter option)
+- 1-2 **eggs** (optional for additional protein)
+- Salt and pepper to taste
+- Optional spices (like garlic powder, onion powder, or paprika)
+
+#### Step-by-Step Instructions
+
+1. **Prepare the Tofu**: Drain the tofu and press it lightly to remove excess moisture. Then, crumble it into a bowl using your hands or a fork.
+
+2. **Heat the Pan**: In a non-stick skillet, melt the butter over medium heat. If you’re using oil instead, heat it until it's shimmering.
+
+3. **Cook the Tofu**: Add the crumbled tofu to the pan. Cook for about 5 minutes, stirring occasionally, until it starts to get a bit golden.
+
+4. **Add Flavor**: Pour in the chopped tomatoes and tomato sauce, then add the soy sauce. Stir everything together, and season with salt, pepper, and any optional spices you enjoy. Let it cook for another 5 minutes, allowing the flavors to meld.
+
+5. **Add Eggs (Optional)**: If you’re using eggs, scramble them in a separate bowl and pour them over the tofu mixture. Stir gently for a couple of minutes until the eggs are just set.
+
+6. **Serve**: Once everything is well combined and heated through, serve it hot. You can enjoy it on its own or pair it with a slice of toast if you have any!
+
+#### Optional Variations or Tips
+- **Spicy Kick**: Add a pinch of red pepper flakes or a dash of hot sauce for some heat.
+- **Creamy Twist**: Drizzle a little sweet cream over the top before serving for added richness.
+- **Herb It Up**: If you have any fresh herbs like basil or parsley, a sprinkle on top can elevate the dish!
+
+Enjoy your late-night cooking! This quick and healthy meal is sure to hit the spot. 🍽️
+================================================================================
+
+================================================================================
+                           FINAL SUMMARY - ALL IMAGES                           
+================================================================================
+┌────────────────────┬───────────┬──────────┬───────────────────────────────┐
+│ Image              │ Detected  │ Time     │ Products                       │
+├────────────────────┼───────────┼──────────┼───────────────────────────────┤
+│ ImHungry.jpg       │ 10        │ 38.3s    │ soy sauce, tomato sauce, tah... │
+└────────────────────┴───────────┴──────────┴───────────────────────────────┘
+
+Total: 1 images, 10 products detected, Average: 38.3s/image
